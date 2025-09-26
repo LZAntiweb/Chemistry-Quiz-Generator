@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🧪 Chemistry Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <h1>🧪 Chemistry Quiz</h1>
+
+    <!-- Setup Section -->
+    <div id="setup">
+      <label for="numQuestions">Number of Questions:</label>
+      <select id="numQuestions">
+        <option value="5">5</option>
+        <option value="10">10</option>
+        <option value="20">20</option>
+        <option value="40">40</option>
+      </select>
+      <button id="startBtn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Section -->
+    <div id="quiz" class="hidden">
+      <div id="questionContainer">
+        <p id="questionCategory"></p>
+        <p id="questionText"></p>
+        <div id="choices"></div>
+      </div>
+      <p id="progressText"></p>
+      <button id="nextBtn" class="hidden">Next Question</button>
+    </div>
+
+    <!-- Result Section -->
+    <div id="result" class="hidden">
+      <h2>🎯 Your Score: <span id="score"></span></h2>
+      <button id="restartBtn">Restart Quiz</button>
+    </div>
+
+    <!-- Review Section -->
+    <div id="review" class="hidden">
+      <h2>📖 Review Your Answers</h2>
+      <div id="reviewList"></div>
+      <button id="backToSetup">Back to Setup</button>
+    </div>
+
+    <!-- Leaderboard -->
+    <div id="leaderboard">
+      <h2>🏆 Leaderboard</h2>
+      <ul id="leaderboardList"></ul>
+      <button id="resetLeaderboard">Reset Leaderboard</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

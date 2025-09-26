@@ -1,0 +1,242 @@
+[
+  {
+    "question": "What is the basic unit of matter?",
+    "choices": ["Atom", "Molecule", "Electron", "Proton"],
+    "answer": "Atom",
+    "category": "Atoms"
+  },
+  {
+    "question": "Which of the following is a chemical reaction?",
+    "choices": ["Melting ice", "Rusting iron", "Boiling water", "Dissolving sugar in water"],
+    "answer": "Rusting iron",
+    "category": "Chemical Reactions"
+  },
+  {
+    "question": "What is the symbol for sodium?",
+    "choices": ["S", "Na", "So", "Sn"],
+    "answer": "Na",
+    "category": "Periodic Table"
+  },
+  {
+    "question": "Which pH value represents a strong acid?",
+    "choices": ["2", "7", "9", "12"],
+    "answer": "2",
+    "category": "Acids & Bases"
+  },
+  {
+    "question": "What type of bond shares electrons between atoms?",
+    "choices": ["Ionic", "Covalent", "Hydrogen", "Metallic"],
+    "answer": "Covalent",
+    "category": "Bonds"
+  },
+  {
+    "question": "Which state of matter has a definite volume but no definite shape?",
+    "choices": ["Solid", "Liquid", "Gas", "Plasma"],
+    "answer": "Liquid",
+    "category": "Matter"
+  },
+  {
+    "question": "Which subatomic particle has a negative charge?",
+    "choices": ["Proton", "Electron", "Neutron", "Photon"],
+    "answer": "Electron",
+    "category": "Atoms"
+  },
+  {
+    "question": "Water is an example of which type of compound?",
+    "choices": ["Ionic", "Covalent", "Metallic", "Acidic"],
+    "answer": "Covalent",
+    "category": "Bonds"
+  },
+  {
+    "question": "Which element is a noble gas?",
+    "choices": ["Oxygen", "Helium", "Nitrogen", "Sodium"],
+    "answer": "Helium",
+    "category": "Periodic Table"
+  },
+  {
+    "question": "Which of these is a base?",
+    "choices": ["HCl", "NaOH", "H2SO4", "CH3COOH"],
+    "answer": "NaOH",
+    "category": "Acids & Bases"
+  },
+  {
+    "question": "What particle is found in the nucleus with protons?",
+    "choices": ["Electron", "Neutron", "Photon", "Quark"],
+    "answer": "Neutron",
+    "category": "Atoms"
+  },
+  {
+    "question": "Which gas do humans exhale when they breathe out?",
+    "choices": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Carbon Dioxide",
+    "category": "Matter"
+  },
+  {
+    "question": "What is the lightest element on the periodic table?",
+    "choices": ["Hydrogen", "Helium", "Lithium", "Oxygen"],
+    "answer": "Hydrogen",
+    "category": "Periodic Table"
+  },
+  {
+    "question": "Which common substance has the chemical formula H2O?",
+    "choices": ["Hydrogen Peroxide", "Water", "Oxygen Gas", "Salt"],
+    "answer": "Water",
+    "category": "Compounds"
+  },
+  {
+    "question": "Which part of the atom has a positive charge?",
+    "choices": ["Proton", "Electron", "Neutron", "Nucleus"],
+    "answer": "Proton",
+    "category": "Atoms"
+  },
+  {
+    "question": "Which metal is liquid at room temperature?",
+    "choices": ["Mercury", "Iron", "Sodium", "Aluminum"],
+    "answer": "Mercury",
+    "category": "Matter"
+  },
+  {
+    "question": "What is the chemical symbol for gold?",
+    "choices": ["G", "Au", "Ag", "Go"],
+    "answer": "Au",
+    "category": "Periodic Table"
+  },
+  {
+    "question": "Which of these is an example of a mixture?",
+    "choices": ["Salt", "Water", "Air", "Carbon Dioxide"],
+    "answer": "Air",
+    "category": "Matter"
+  },
+  {
+    "question": "Which acid is found in lemons?",
+    "choices": ["Sulfuric Acid", "Hydrochloric Acid", "Citric Acid", "Acetic Acid"],
+    "answer": "Citric Acid",
+    "category": "Acids & Bases"
+  },
+  {
+    "question": "What is the process of a liquid changing to a gas called?",
+    "choices": ["Condensation", "Freezing", "Evaporation", "Melting"],
+    "answer": "Evaporation",
+    "category": "Matter"
+  },
+  {
+    "question": "Which scientist created the periodic table?",
+    "choices": ["Einstein", "Mendeleev", "Newton", "Bohr"],
+    "answer": "Mendeleev",
+    "category": "Periodic Table"
+  },
+  {
+    "question": "Which gas is essential for fire to burn?",
+    "choices": ["Carbon Dioxide", "Nitrogen", "Oxygen", "Hydrogen"],
+    "answer": "Oxygen",
+    "category": "Matter"
+  },
+  {
+    "question": "What is the pH of pure water?",
+    "choices": ["0", "7", "14", "2"],
+    "answer": "7",
+    "category": "Acids & Bases"
+  },
+  {
+    "question": "Which element has the symbol 'Fe'?",
+    "choices": ["Fluorine", "Iron", "Francium", "Fermium"],
+    "answer": "Iron",
+    "category": "Periodic Table"
+  },
+  {
+    "question": "What is table salt chemically known as?",
+    "choices": ["NaCl", "KCl", "CaCl2", "MgCl2"],
+    "answer": "NaCl",
+    "category": "Compounds"
+  },
+  {
+    "question": "Which subatomic particle determines the identity of an element?",
+    "choices": ["Neutron", "Proton", "Electron", "Photon"],
+    "answer": "Proton",
+    "category": "Atoms"
+  },
+  {
+    "question": "Which process turns a solid directly into a gas?",
+    "choices": ["Melting", "Evaporation", "Sublimation", "Condensation"],
+    "answer": "Sublimation",
+    "category": "Matter"
+  },
+  {
+    "question": "What type of reaction combines oxygen with another substance?",
+    "choices": ["Combustion", "Decomposition", "Neutralization", "Displacement"],
+    "answer": "Combustion",
+    "category": "Chemical Reactions"
+  },
+  {
+    "question": "Which gas is used in balloons because it is lighter than air?",
+    "choices": ["Oxygen", "Hydrogen", "Helium", "Nitrogen"],
+    "answer": "Helium",
+    "category": "Matter"
+  },
+  {
+    "question": "What is vinegar chemically known as?",
+    "choices": ["Acetic Acid", "Sulfuric Acid", "Hydrochloric Acid", "Citric Acid"],
+    "answer": "Acetic Acid",
+    "category": "Acids & Bases"
+  },
+  {
+    "question": "Which metal is used in electrical wiring?",
+    "choices": ["Iron", "Aluminum", "Copper", "Silver"],
+    "answer": "Copper",
+    "category": "Matter"
+  },
+  {
+    "question": "What is the smallest particle of an element that retains its properties?",
+    "choices": ["Atom", "Molecule", "Electron", "Proton"],
+    "answer": "Atom",
+    "category": "Atoms"
+  },
+  {
+    "question": "Which type of bond is formed by the transfer of electrons?",
+    "choices": ["Ionic", "Covalent", "Hydrogen", "Metallic"],
+    "answer": "Ionic",
+    "category": "Bonds"
+  },
+  {
+    "question": "Which element is needed by the thyroid gland?",
+    "choices": ["Calcium", "Iodine", "Iron", "Potassium"],
+    "answer": "Iodine",
+    "category": "Periodic Table"
+  },
+  {
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "choices": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Helium"],
+    "answer": "Nitrogen",
+    "category": "Matter"
+  },
+  {
+    "question": "Which chemical is commonly known as baking soda?",
+    "choices": ["NaCl", "NaOH", "NaHCO3", "CaCO3"],
+    "answer": "NaHCO3",
+    "category": "Compounds"
+  },
+  {
+    "question": "Which reaction type breaks down a compound into simpler substances?",
+    "choices": ["Decomposition", "Synthesis", "Combustion", "Neutralization"],
+    "answer": "Decomposition",
+    "category": "Chemical Reactions"
+  },
+  {
+    "question": "What is ammonia’s chemical formula?",
+    "choices": ["NH3", "NO2", "HNO3", "N2O"],
+    "answer": "NH3",
+    "category": "Compounds"
+  },
+  {
+    "question": "Which scientist proposed the nuclear model of the atom?",
+    "choices": ["Thomson", "Rutherford", "Bohr", "Dalton"],
+    "answer": "Rutherford",
+    "category": "Atoms"
+  },
+  {
+    "question": "Which acid is produced in the stomach to help digestion?",
+    "choices": ["Sulfuric Acid", "Nitric Acid", "Hydrochloric Acid", "Lactic Acid"],
+    "answer": "Hydrochloric Acid",
+    "category": "Acids & Bases"
+  }
+]
